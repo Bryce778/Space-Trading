@@ -23,9 +23,13 @@ You fly between different planets in the solar system by buying them while they'
 
 ## Concepts used:
 -Classes and objects: Used to get all the different planets you can choose from, as well as the ships stats(fuel and capacity), balance and a bunch more.
+
 -Exception handling: Used to catch something that isn't a number, the number is not in bounds, or your ship/inventory is full.
+
 -Inheritance: The different types of items you can get all extend from the the over all item class named cargo.
+
 -Array List: Used to store Planet resources you can get and ones on the ship.
+
 
 ## How to Compile and Run
 1. Click the green **Code** button, choose **Download ZIP**, and unzip it.
