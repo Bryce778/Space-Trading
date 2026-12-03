@@ -30,6 +30,8 @@ You fly between different planets in the solar system by buying them while they'
 
 -Array List: Used to store Planet resources you can get and ones on the ship.
 
+-Abstract Class: Used to be the parent class/blueprint for the item classes.
+
 
 ## How to Compile and Run
 1. Click the green **Code** button, choose **Download ZIP**, and unzip it.
